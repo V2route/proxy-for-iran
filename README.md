@@ -94,6 +94,11 @@ or skip the ops and get managed configs / a
 
 ---
 
+## Related
+
+- 📲 [telegram-proxy-iran](https://github.com/V2route/telegram-proxy-iran) —
+  free tap-to-connect MTProto Telegram proxies for Iran.
+
 ## Resources
 
 - 📚 [v2route blog — VPN & internet guides for Iran](https://v2route.com/blog)
