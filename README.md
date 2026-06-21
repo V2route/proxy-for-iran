@@ -1,11 +1,18 @@
-# V2Ray / Xray Setup Guide for Iran 🇮🇷
+# Proxy for Iran — V2Ray / Xray (VLESS + Reality) Setup Guide 🇮🇷
 
-A practical, no-nonsense guide to setting up and troubleshooting **V2Ray / Xray**
-(VLESS, Reality, Hysteria2, Trojan) for reliable connectivity from Iran — client
-install, optimal settings, and fixing the errors people actually hit.
+A practical guide to setting up a **proxy / VPN for Iran** with **V2Ray / Xray** —
+VLESS, Reality, Hysteria2 and Trojan. Client install, optimal settings, and fixes
+for the errors people actually hit. The kind of **v2ray proxy** that keeps working
+when a plain proxy or mainstream VPN gets blocked in Iran.
 
-> Maintained by the **[v2route](https://v2route.com)** team. Bilingual guides,
-> a free trial, and ready-to-use configs live at **[v2route.com](https://v2route.com)**.
+`proxy for iran` · `v2ray proxy` · `vless reality` · `xray config` · `vpn iran`
+· `پروکسی` · `فیلترشکن` · `کانفیگ v2ray`
+
+> 🔄 Need a ready config or a **free trial**? Get one at
+> **[v2route.com](https://v2route.com)**. Looking for a **Telegram proxy**? See
+> [telegram-proxy-iran](https://github.com/V2route/telegram-proxy-iran).
+>
+> Maintained by the **[v2route](https://v2route.com)** team.
 
 ---
 
